@@ -1,0 +1,88 @@
+{
+  "company_profile": {
+    "name": "Innovate Solutions Inc.",
+    "founded_year": 2010,
+    "is_publicly_traded": true,
+    "headquarters": {
+      "city": "San Francisco",
+      "state": "CA",
+      "country": "USA"
+    },
+    "departments": [
+      {
+        "dept_name": "Engineering",
+        "employees": [
+          {
+            "employee_id": "eng_01",
+            "name": "Alex Johnson",
+            "role": "Software Engineer",
+            "active": true
+          },
+          {
+            "employee_id": "eng_02",
+            "name": "Maria Garcia",
+            "role": "DevOps Engineer",
+            "active": true
+          }
+        ]
+      },
+      {
+        "dept_name": "Marketing",
+        "employees": [
+          {
+            "employee_id": "mkt_01",
+            "name": "Sarah Lee",
+            "role": "Marketing Manager",
+            "active": true
+          },
+          {
+            "employee_id": "mkt_02",
+            "name": "Ben Carter",
+            "role": "Social Media Specialist",
+            "active": false
+          }
+        ]
+      },
+      {
+        "dept_name": "Human Resources",
+        "employees": [
+          {
+            "employee_id": "hr_01",
+            "name": "Chris Davis",
+            "role": "HR Director",
+            "active": true
+          },
+          {
+            "employee_id": "hr_02",
+            "name": "Jessica White",
+            "role": "Recruiter",
+            "active": true
+          }
+        ]
+      },
+      {
+        "dept_name": "Sales",
+        "employees": [
+          {
+            "employee_id": "sal_01",
+            "name": "Daniel Brown",
+            "role": "Sales Lead",
+            "active": true
+          },
+          {
+            "employee_id": "sal_02",
+            "name": "Emily Chen",
+            "role": "Account Executive",
+            "active": true
+          }
+        ]
+      }
+    ],
+    "projects_in_progress": [
+      "Project X",
+      "Project Y",
+      "Project Z"
+    ],
+    "company_size": "Large"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "event_log": [
+    "Application startup",
+    {
+      "timestamp": "2025-10-01T08:00:00Z",
+      "event": "user_login",
+      "user_id": 123
+    },
+    "Database connection established",
+    {
+      "timestamp": "2025-10-01T08:01:00Z",
+      "event": "api_request",
+      "endpoint": "/data",
+      "status": "success"
+    },
+    "Data processing started",
+    {
+      "timestamp": "2025-10-01T08:05:00Z",
+      "event": "new_user_registration",
+      "user_id": 124
+    },
+    "Server health check",
+    "Data backup completed",
+    {
+      "timestamp": "2025-10-01T09:30:00Z",
+      "event": "user_logout",
+      "user_id": 123
+    },
+    "Application shutdown"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "system_config": {
+    "network_settings": {
+      "ip_address": "192.168.1.1",
+      "subnet_mask": "255.255.255.0",
+      "gateway": "192.168.1.254"
+    },
+    "security": {
+      "firewall_enabled": true,
+      "log_level": "info",
+      "allowed_ports": [80, 443, 22]
+    },
+    "user_profiles": {
+      "admin": {
+        "access_level": "full",
+        "last_login": "2025-10-01T10:00:00Z"
+      },
+      "guest": {
+        "access_level": "read_only",
+        "last_login": "2025-09-30T15:30:00Z"
+      }
+    },
+    "service_status": {
+      "database": "online",
+      "web_server": "online",
+      "cache": "offline"
+    }
+  }
+}

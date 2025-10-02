@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "id": 101,
+      "name": "Laptop Pro",
+      "category": "Electronics",
+      "price": 1200.00,
+      "inStock": true,
+      "ratings": [4.5, 4.8, 4.9]
+    },
+    {
+      "id": 102,
+      "name": "Mechanical Keyboard",
+      "category": "Accessories",
+      "price": 85.50,
+      "inStock": true,
+      "ratings": [4.7, 4.6]
+    },
+    {
+      "id": 103,
+      "name": "Wireless Mouse",
+      "category": "Accessories",
+      "price": 35.00,
+      "inStock": false,
+      "ratings": [4.2]
+    },
+    {
+      "id": 104,
+      "name": "4K Monitor",
+      "category": "Electronics",
+      "price": 450.00,
+      "inStock": true,
+      "ratings": [4.9]
+    },
+    {
+      "id": 105,
+      "name": "USB-C Hub",
+      "category": "Accessories",
+      "price": 25.00,
+      "inStock": true,
+      "ratings": [4.0, 4.1]
+    },
+    {
+      "id": 106,
+      "name": "Noise Cancelling Headphones",
+      "category": "Audio",
+      "price": 250.00,
+      "inStock": true,
+      "ratings": [4.8, 4.7, 4.9]
+    },
+    {
+      "id": 107,
+      "name": "Smart Speaker",
+      "category": "Audio",
+      "price": 75.00,
+      "inStock": false,
+      "ratings": [4.3, 4.5]
+    },
+    {
+      "id": 108,
+      "name": "External Hard Drive",
+      "category": "Storage",
+      "price": 99.99,
+      "inStock": true,
+      "ratings": [4.6, 4.7]
+    },
+    {
+      "id": 109,
+      "name": "Webcam HD",
+      "category": "Accessories",
+      "price": 60.00,
+      "inStock": true,
+      "ratings": [4.2]
+    },
+    {
+      "id": 110,
+      "name": "Gaming Chair",
+      "category": "Furniture",
+      "price": 350.00,
+      "inStock": true,
+      "ratings": [4.5, 4.8]
+    }
+  ]
+}

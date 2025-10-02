@@ -1,0 +1,12 @@
+{
+  "currency_code": "USD",
+  "currency_name": "United States Dollar",
+  "exchange_rate_to_eur": 0.95,
+  "last_updated": "2025-10-01T10:00:00Z",
+  "is_active": true,
+  "country_of_origin": "USA",
+  "symbol": "$",
+  "decimal_places": 2,
+  "pegged_to_gold": false,
+  "market_cap_in_trillions": 2.5
+}

@@ -1,0 +1,63 @@
+[
+  {
+    "_id": "507f1f77bcf86cd799439011",
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "age": 28,
+    "status": "active",
+    "role": "developer",
+    "salary": 75000,
+    "joinDate": 1609459200,
+    "lastLogin": 1704067200000,
+    "address": {
+      "street": "123 Main St",
+      "city": "New York",
+      "state": "NY",
+      "zipCode": "10001"
+    },
+    "skills": ["JavaScript", "Python", "React"],
+    "projects": 5,
+    "isActive": true
+  },
+  {
+    "_id": "507f1f77bcf86cd799439012",
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "age": 32,
+    "status": "active",
+    "role": "manager",
+    "salary": 95000,
+    "joinDate": 1577836800,
+    "lastLogin": 1704153600000,
+    "address": {
+      "street": "456 Oak Ave",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zipCode": "90001"
+    },
+    "skills": ["Management", "Agile", "Leadership"],
+    "projects": 8,
+    "isActive": true
+  },
+  {
+    "_id": "507f1f77bcf86cd799439013",
+    "name": "Mike Johnson",
+    "email": "mike.johnson@example.com",
+    "age": 25,
+    "status": "inactive",
+    "role": "developer",
+    "salary": 65000,
+    "joinDate": 1640995200,
+    "lastLogin": 1701475200000,
+    "address": {
+      "street": "789 Pine Rd",
+      "city": "Chicago",
+      "state": "IL",
+      "zipCode": "60601"
+    },
+    "skills": ["Java", "Spring Boot", "SQL"],
+    "projects": 3,
+    "isActive": false
+  }
+]
+

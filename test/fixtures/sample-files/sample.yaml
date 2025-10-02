@@ -1,0 +1,37 @@
+users:
+  - id: 1
+    name: John Doe
+    email: john.doe@example.com
+    profile:
+      age: 30
+      location: New York
+      preferences:
+        theme: dark
+        notifications: true
+        language: en
+    roles:
+      - user
+      - admin
+    createdAt: 2025-01-01T00:00:00Z
+    isActive: true
+  
+  - id: 2
+    name: Jane Smith
+    email: jane.smith@example.com
+    profile:
+      age: 28
+      location: Los Angeles
+      preferences:
+        theme: light
+        notifications: false
+        language: en
+    roles:
+      - user
+    createdAt: 2025-01-02T00:00:00Z
+    isActive: true
+
+metadata:
+  version: 1.0.0
+  lastUpdated: 2025-01-10T12:00:00Z
+  totalUsers: 2
+  activeUsers: 2

@@ -1,0 +1,302 @@
+{
+  "testCases": [
+    {
+      "name": "Simple Array of Objects",
+      "description": "Basic array with simple objects",
+      "data": [
+        {"id": 1, "name": "John", "age": 30},
+        {"id": 2, "name": "Jane", "age": 25},
+        {"id": 3, "name": "Bob", "age": 35}
+      ]
+    },
+    {
+      "name": "Nested Objects Array",
+      "description": "Array with deeply nested objects",
+      "data": [
+        {
+          "user": {
+            "personal": {
+              "name": "Alice",
+              "contact": {
+                "email": "alice@example.com",
+                "phone": "+1234567890"
+              }
+            },
+            "preferences": {
+              "theme": "dark",
+              "notifications": true
+            }
+          },
+          "orders": [
+            {"id": "ORD-001", "amount": 99.99},
+            {"id": "ORD-002", "amount": 149.50}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mixed Data Types",
+      "description": "Array with various data types including dates, booleans, nulls",
+      "data": [
+        {
+          "string": "Hello World",
+          "number": 42,
+          "float": 3.14159,
+          "boolean": true,
+          "null": null,
+          "undefined": undefined,
+          "date": "2024-01-15T10:30:00Z",
+          "timestamp": 1705312200000,
+          "array": [1, 2, 3],
+          "object": {"nested": "value"}
+        }
+      ]
+    },
+    {
+      "name": "Empty and Single Item Arrays",
+      "description": "Edge cases with empty and single item arrays",
+      "data": []
+    },
+    {
+      "name": "Single Item Array",
+      "description": "Array with only one item",
+      "data": [{"id": 1, "name": "Solo Item"}]
+    },
+    {
+      "name": "Large Dataset",
+      "description": "Array with many items for performance testing",
+      "data": []
+    },
+    {
+      "name": "Complex Nested Structure",
+      "description": "Deeply nested objects with arrays",
+      "data": [
+        {
+          "company": {
+            "name": "TechCorp",
+            "departments": [
+              {
+                "name": "Engineering",
+                "teams": [
+                  {
+                    "name": "Frontend",
+                    "members": [
+                      {"name": "Alice", "role": "Senior Developer"},
+                      {"name": "Bob", "role": "Junior Developer"}
+                    ]
+                  },
+                  {
+                    "name": "Backend",
+                    "members": [
+                      {"name": "Charlie", "role": "Lead Developer"},
+                      {"name": "Diana", "role": "Developer"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Special Characters and Unicode",
+      "description": "Data with special characters, emojis, and unicode",
+      "data": [
+        {
+          "emoji": "🚀",
+          "unicode": "café",
+          "special_chars": "Hello & \"World\" <script>alert('test')</script>",
+          "newlines": "Line 1\nLine 2\r\nLine 3",
+          "tabs": "Column1\tColumn2\tColumn3"
+        }
+      ]
+    },
+    {
+      "name": "Date and Time Formats",
+      "description": "Various date and time formats",
+      "data": [
+        {
+          "iso_date": "2024-01-15",
+          "iso_datetime": "2024-01-15T10:30:00Z",
+          "unix_timestamp": 1705312200,
+          "unix_timestamp_ms": 1705312200000,
+          "custom_format": "15/01/2024 10:30 AM",
+          "relative_date": "2 days ago"
+        }
+      ]
+    },
+    {
+      "name": "Boolean Variations",
+      "description": "Different boolean representations",
+      "data": [
+        {
+          "true_boolean": true,
+          "false_boolean": false,
+          "string_true": "true",
+          "string_false": "false",
+          "number_one": 1,
+          "number_zero": 0,
+          "yes_string": "yes",
+          "no_string": "no"
+        }
+      ]
+    },
+    {
+      "name": "Null and Undefined Handling",
+      "description": "Various null and undefined scenarios",
+      "data": [
+        {
+          "null_value": null,
+          "undefined_value": undefined,
+          "empty_string": "",
+          "zero": 0,
+          "false_value": false,
+          "empty_array": [],
+          "empty_object": {}
+        }
+      ]
+    },
+    {
+      "name": "Array of Primitives",
+      "description": "Array containing primitive values",
+      "data": [1, 2, 3, "four", true, null]
+    },
+    {
+      "name": "Object with Array Properties",
+      "description": "Object containing arrays as properties",
+      "data": [
+        {
+          "tags": ["javascript", "react", "typescript"],
+          "scores": [95, 87, 92, 78],
+          "flags": [true, false, true, true],
+          "mixed": [1, "two", true, null, {"nested": "object"}]
+        }
+      ]
+    },
+    {
+      "name": "Circular Reference Simulation",
+      "description": "Data that might cause issues with circular references",
+      "data": [
+        {
+          "id": 1,
+          "parent": {
+            "id": 0,
+            "children": [
+              {"id": 1, "name": "Child 1"},
+              {"id": 2, "name": "Child 2"}
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Very Long Strings",
+      "description": "Data with very long string values",
+      "data": [
+        {
+          "short": "Hi",
+          "medium": "This is a medium length string that should be handled properly",
+          "long": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+          "very_long": "A".repeat(1000)
+        }
+      ]
+    },
+    {
+      "name": "Numeric Edge Cases",
+      "description": "Various numeric edge cases",
+      "data": [
+        {
+          "zero": 0,
+          "negative": -42,
+          "decimal": 3.14159,
+          "scientific": 1.23e-4,
+          "infinity": Infinity,
+          "negative_infinity": -Infinity,
+          "not_a_number": NaN,
+          "max_safe_integer": 9007199254740991,
+          "min_safe_integer": -9007199254740991
+        }
+      ]
+    },
+    {
+      "name": "Object with Undefined Keys",
+      "description": "Object with undefined property values",
+      "data": [
+        {
+          "defined": "value",
+          "undefined": undefined,
+          "null": null,
+          "empty": ""
+        }
+      ]
+    },
+    {
+      "name": "Array with Mixed Object Structures",
+      "description": "Array where objects have different structures",
+      "data": [
+        {"id": 1, "name": "Simple"},
+        {"id": 2, "name": "Complex", "details": {"age": 30, "city": "NYC"}},
+        {"id": 3, "name": "Minimal"},
+        {"id": 4, "name": "Extended", "extra": {"hobbies": ["reading", "coding"], "active": true}}
+      ]
+    },
+    {
+      "name": "Special JSON Values",
+      "description": "Special JSON values and edge cases",
+      "data": [
+        {
+          "empty_object": {},
+          "empty_array": [],
+          "whitespace_string": "   ",
+          "newline_string": "\n",
+          "tab_string": "\t",
+          "backslash": "\\",
+          "quote_string": "\"",
+          "apostrophe": "'"
+        }
+      ]
+    },
+    {
+      "name": "Real-world API Response",
+      "description": "Simulated real-world API response structure",
+      "data": [
+        {
+          "status": "success",
+          "data": {
+            "users": [
+              {
+                "id": 1,
+                "username": "john_doe",
+                "email": "john@example.com",
+                "profile": {
+                  "firstName": "John",
+                  "lastName": "Doe",
+                  "avatar": "https://example.com/avatar1.jpg",
+                  "settings": {
+                    "theme": "dark",
+                    "notifications": true,
+                    "language": "en"
+                  }
+                },
+                "createdAt": "2024-01-01T00:00:00Z",
+                "lastLogin": "2024-01-15T10:30:00Z"
+              }
+            ],
+            "pagination": {
+              "page": 1,
+              "limit": 10,
+              "total": 100,
+              "hasNext": true
+            }
+          },
+          "meta": {
+            "requestId": "req_123456",
+            "timestamp": 1705312200000,
+            "version": "1.0"
+          }
+        }
+      ]
+    }
+  ]
+}

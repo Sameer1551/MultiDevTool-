@@ -1,0 +1,345 @@
+{
+  "testDataSets": {
+    "simpleArray": [
+      {"id": 1, "name": "John", "age": 30},
+      {"id": 2, "name": "Jane", "age": 25},
+      {"id": 3, "name": "Bob", "age": 35}
+    ],
+    "nestedObjects": [
+      {
+        "user": {
+          "personal": {
+            "name": "Alice",
+            "contact": {
+              "email": "alice@example.com",
+              "phone": "+1234567890"
+            }
+          },
+          "preferences": {
+            "theme": "dark",
+            "notifications": true
+          }
+        },
+        "orders": [
+          {"id": "ORD-001", "amount": 99.99},
+          {"id": "ORD-002", "amount": 149.50}
+        ]
+      }
+    ],
+    "mixedDataTypes": [
+      {
+        "string": "Hello World",
+        "number": 42,
+        "float": 3.14159,
+        "boolean": true,
+        "null": null,
+        "date": "2024-01-15T10:30:00Z",
+        "timestamp": 1705312200000,
+        "array": [1, 2, 3],
+        "object": {"nested": "value"}
+      }
+    ],
+    "emptyArray": [],
+    "singleItem": [{"id": 1, "name": "Solo Item"}],
+    "complexNested": [
+      {
+        "company": {
+          "name": "TechCorp",
+          "departments": [
+            {
+              "name": "Engineering",
+              "teams": [
+                {
+                  "name": "Frontend",
+                  "members": [
+                    {"name": "Alice", "role": "Senior Developer"},
+                    {"name": "Bob", "role": "Junior Developer"}
+                  ]
+                },
+                {
+                  "name": "Backend",
+                  "members": [
+                    {"name": "Charlie", "role": "Lead Developer"},
+                    {"name": "Diana", "role": "Developer"}
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "specialCharacters": [
+      {
+        "emoji": "🚀",
+        "unicode": "café",
+        "special_chars": "Hello & \"World\" <script>alert('test')</script>",
+        "newlines": "Line 1\nLine 2\r\nLine 3",
+        "tabs": "Column1\tColumn2\tColumn3"
+      }
+    ],
+    "dateFormats": [
+      {
+        "iso_date": "2024-01-15",
+        "iso_datetime": "2024-01-15T10:30:00Z",
+        "iso_datetime_local": "2024-01-15T10:30:00+05:30",
+        "unix_timestamp": 1705312200,
+        "unix_timestamp_ms": 1705312200000,
+        "custom_format": "15/01/2024 10:30 AM",
+        "relative_date": "2 days ago"
+      }
+    ],
+    "booleanVariations": [
+      {
+        "true_boolean": true,
+        "false_boolean": false,
+        "string_true": "true",
+        "string_false": "false",
+        "number_one": 1,
+        "number_zero": 0,
+        "yes_string": "yes",
+        "no_string": "no"
+      }
+    ],
+    "nullHandling": [
+      {
+        "null_value": null,
+        "undefined_value": undefined,
+        "empty_string": "",
+        "zero": 0,
+        "false_value": false,
+        "empty_array": [],
+        "empty_object": {}
+      }
+    ],
+    "primitiveArray": [1, 2, 3, "four", true, null],
+    "arrayProperties": [
+      {
+        "tags": ["javascript", "react", "typescript"],
+        "scores": [95, 87, 92, 78],
+        "flags": [true, false, true, true],
+        "mixed": [1, "two", true, null, {"nested": "object"}]
+      }
+    ],
+    "longStrings": [
+      {
+        "short": "Hi",
+        "medium": "This is a medium length string that should be handled properly",
+        "long": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "very_long": "A".repeat(1000)
+      }
+    ],
+    "numericEdgeCases": [
+      {
+        "zero": 0,
+        "negative": -42,
+        "decimal": 3.14159,
+        "scientific": 1.23e-4,
+        "infinity": Infinity,
+        "negative_infinity": -Infinity,
+        "not_a_number": NaN,
+        "max_safe_integer": 9007199254740991,
+        "min_safe_integer": -9007199254740991
+      }
+    ],
+    "mixedStructures": [
+      {"id": 1, "name": "Simple"},
+      {"id": 2, "name": "Complex", "details": {"age": 30, "city": "NYC"}},
+      {"id": 3, "name": "Minimal"},
+      {"id": 4, "name": "Extended", "extra": {"hobbies": ["reading", "coding"], "active": true}}
+    ],
+    "apiResponse": [
+      {
+        "status": "success",
+        "data": {
+          "users": [
+            {
+              "id": 1,
+              "username": "john_doe",
+              "email": "john@example.com",
+              "profile": {
+                "firstName": "John",
+                "lastName": "Doe",
+                "avatar": "https://example.com/avatar1.jpg",
+                "settings": {
+                  "theme": "dark",
+                  "notifications": true,
+                  "language": "en"
+                }
+              },
+              "createdAt": "2024-01-01T00:00:00Z",
+              "lastLogin": "2024-01-15T10:30:00Z"
+            }
+          ],
+          "pagination": {
+            "page": 1,
+            "limit": 10,
+            "total": 100,
+            "hasNext": true
+          }
+        },
+        "meta": {
+          "requestId": "req_123456",
+          "timestamp": 1705312200000,
+          "version": "1.0"
+        }
+      }
+    ],
+    "ecommerceData": [
+      {
+        "order_id": "ORD-001",
+        "customer": {
+          "id": 123,
+          "name": "John Smith",
+          "email": "john@example.com",
+          "address": {
+            "street": "123 Main St",
+            "city": "New York",
+            "state": "NY",
+            "zip": "10001"
+          }
+        },
+        "items": [
+          {
+            "product_id": "PROD-001",
+            "name": "Laptop",
+            "price": 999.99,
+            "quantity": 1,
+            "category": "Electronics"
+          },
+          {
+            "product_id": "PROD-002",
+            "name": "Mouse",
+            "price": 29.99,
+            "quantity": 2,
+            "category": "Accessories"
+          }
+        ],
+        "total": 1059.97,
+        "status": "shipped",
+        "order_date": "2024-01-15T10:30:00Z",
+        "shipping_date": "2024-01-16T09:00:00Z"
+      }
+    ],
+    "financialData": [
+      {
+        "transaction_id": "TXN-001",
+        "account": {
+          "account_number": "1234567890",
+          "account_type": "checking",
+          "balance": 2500.75
+        },
+        "transaction": {
+          "type": "debit",
+          "amount": 150.00,
+          "description": "Grocery Store Purchase",
+          "merchant": "Whole Foods",
+          "category": "Food & Dining"
+        },
+        "timestamp": "2024-01-15T14:30:00Z",
+        "location": {
+          "latitude": 40.7128,
+          "longitude": -74.0060,
+          "city": "New York",
+          "state": "NY"
+        }
+      }
+    ],
+    "socialMediaData": [
+      {
+        "post_id": "POST-001",
+        "author": {
+          "user_id": 456,
+          "username": "jane_doe",
+          "display_name": "Jane Doe",
+          "avatar": "https://example.com/avatar.jpg",
+          "verified": true
+        },
+        "content": {
+          "text": "Just had an amazing day at the beach! 🏖️ #summer #vacation",
+          "images": [
+            "https://example.com/image1.jpg",
+            "https://example.com/image2.jpg"
+          ],
+          "hashtags": ["summer", "vacation"],
+          "mentions": ["@friend1", "@friend2"]
+        },
+        "engagement": {
+          "likes": 42,
+          "comments": 8,
+          "shares": 3,
+          "views": 156
+        },
+        "timestamp": "2024-01-15T16:45:00Z",
+        "location": "Miami Beach, FL"
+      }
+    ],
+    "inventoryData": [
+      {
+        "product_id": "PROD-001",
+        "name": "Wireless Headphones",
+        "brand": "TechBrand",
+        "category": "Electronics",
+        "subcategory": "Audio",
+        "sku": "WH-001-BLK",
+        "pricing": {
+          "cost": 45.00,
+          "msrp": 99.99,
+          "sale_price": 79.99,
+          "currency": "USD"
+        },
+        "inventory": {
+          "warehouse_a": 25,
+          "warehouse_b": 15,
+          "warehouse_c": 8,
+          "total": 48,
+          "reserved": 5,
+          "available": 43
+        },
+        "specifications": {
+          "weight": "250g",
+          "dimensions": "20cm x 18cm x 8cm",
+          "battery_life": "20 hours",
+          "connectivity": ["Bluetooth 5.0", "3.5mm jack"],
+          "colors": ["Black", "White", "Blue"]
+        },
+        "reviews": {
+          "average_rating": 4.5,
+          "total_reviews": 127,
+          "rating_distribution": {
+            "5_star": 78,
+            "4_star": 32,
+            "3_star": 12,
+            "2_star": 3,
+            "1_star": 2
+          }
+        },
+        "last_updated": "2024-01-15T12:00:00Z"
+      }
+    ]
+  },
+  "invalidJsonExamples": {
+    "missingQuotes": "{id: 1, name: John}",
+    "trailingComma": '{"id": 1, "name": "John",}',
+    "unclosedObject": '{"id": 1, "name": "John"',
+    "unclosedArray": '[{"id": 1, "name": "John"}',
+    "invalidEscape": '{"text": "Invalid \escape"}',
+    "singleQuote": "{'id': 1, 'name': 'John'}",
+    "noQuotes": "{id: 1, name: John, active: true}",
+    "commaBeforeValue": '{"id": 1, "name": "John", , "active": true}',
+    "duplicateKeys": '{"id": 1, "id": 2, "name": "John"}',
+    "invalidNumber": '{"id": 01, "name": "John"}'
+  },
+  "edgeCases": {
+    "emptyString": "",
+    "whitespaceOnly": "   \n\t  ",
+    "singlePrimitive": "42",
+    "singleString": '"Hello World"',
+    "singleBoolean": "true",
+    "singleNull": "null",
+    "singleObject": '{"id": 1}',
+    "singleArray": '[1, 2, 3]',
+    "nestedArrays": '[[[1, 2], [3, 4]], [[5, 6], [7, 8]]]',
+    "circularReference": '{"a": {"b": {"c": "value"}}}'
+  }
+}

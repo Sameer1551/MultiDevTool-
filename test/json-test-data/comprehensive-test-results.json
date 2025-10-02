@@ -1,0 +1,202 @@
+{
+  "summary": {
+    "totalTests": 15,
+    "passed": 11,
+    "failed": 4,
+    "successRate": 73.33333333333333,
+    "invalidJsonTests": {
+      "total": 15,
+      "passed": 13,
+      "failed": 2
+    }
+  },
+  "testResults": [
+    {
+      "testName": "Simple Array of Objects",
+      "input": "[{\"id\":1,\"name\":\"John\",\"age\":30},{\"id\":2,\"name\":\"Jane\",\"age\":25},{\"id\":3,\"name\":\"Bob\",\"age\":35}]",
+      "expectedHeaders": 3,
+      "actualHeaders": 3,
+      "expectedRows": 3,
+      "actualRows": 3,
+      "success": true,
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": true
+    },
+    {
+      "testName": "Deeply Nested Objects",
+      "input": "[{\"company\":{\"name\":\"TechCorp\",\"departments\":[{\"name\":\"Engineering\",\"teams\":[{\"name\":\"Frontend\",\"mem...",
+      "expectedHeaders": 6,
+      "actualHeaders": 2,
+      "expectedRows": 1,
+      "actualRows": 1,
+      "success": true,
+      "headersMatch": false,
+      "rowsMatch": true,
+      "passed": false
+    },
+    {
+      "testName": "Mixed Data Types with Special Values",
+      "input": "[{\"string\":\"Hello World\",\"number\":42,\"float\":3.14159,\"boolean\":true,\"null\":null,\"date\":\"2024-01-15T1...",
+      "expectedHeaders": 15,
+      "actualHeaders": 14,
+      "expectedRows": 1,
+      "actualRows": 1,
+      "success": true,
+      "headersMatch": false,
+      "rowsMatch": true,
+      "passed": false
+    },
+    {
+      "testName": "Empty Array",
+      "input": "[]",
+      "expectedHeaders": 0,
+      "actualHeaders": 0,
+      "expectedRows": 0,
+      "actualRows": 0,
+      "success": true,
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": true
+    },
+    {
+      "testName": "Single Item Array",
+      "input": "[{\"id\":1,\"name\":\"Solo Item\"}]",
+      "expectedHeaders": 2,
+      "actualHeaders": 2,
+      "expectedRows": 1,
+      "actualRows": 1,
+      "success": true,
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": true
+    },
+    {
+      "testName": "Array of Primitives",
+      "input": "[1,2,3,\"four\",true,null]",
+      "expectedHeaders": 1,
+      "actualHeaders": 1,
+      "expectedRows": 6,
+      "actualRows": 6,
+      "success": true,
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": true
+    },
+    {
+      "testName": "Object with Array Properties",
+      "input": "[{\"tags\":[\"javascript\",\"react\",\"typescript\"],\"scores\":[95,87,92,78],\"flags\":[true,false,true,true],\"...",
+      "expectedHeaders": 4,
+      "actualHeaders": 4,
+      "expectedRows": 1,
+      "actualRows": 1,
+      "success": true,
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": true
+    },
+    {
+      "testName": "Date and Time Formats",
+      "input": "[{\"iso_date\":\"2024-01-15\",\"iso_datetime\":\"2024-01-15T10:30:00Z\",\"iso_datetime_local\":\"2024-01-15T10:...",
+      "expectedHeaders": 7,
+      "actualHeaders": 7,
+      "expectedRows": 1,
+      "actualRows": 1,
+      "success": true,
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": true
+    },
+    {
+      "testName": "Boolean Variations",
+      "input": "[{\"true_boolean\":true,\"false_boolean\":false,\"string_true\":\"true\",\"string_false\":\"false\",\"number_one\"...",
+      "expectedHeaders": 8,
+      "actualHeaders": 8,
+      "expectedRows": 1,
+      "actualRows": 1,
+      "success": true,
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": true
+    },
+    {
+      "testName": "Numeric Edge Cases",
+      "input": "[{\"zero\":0,\"negative\":-42,\"decimal\":3.14159,\"scientific\":0.000123,\"infinity\":null,\"negative_infinity...",
+      "expectedHeaders": 9,
+      "actualHeaders": 9,
+      "expectedRows": 1,
+      "actualRows": 1,
+      "success": true,
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": true
+    },
+    {
+      "testName": "Very Long Strings",
+      "input": "[{\"short\":\"Hi\",\"medium\":\"This is a medium length string that should be handled properly\",\"long\":\"Lor...",
+      "expectedHeaders": 4,
+      "actualHeaders": 4,
+      "expectedRows": 1,
+      "actualRows": 1,
+      "success": true,
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": true
+    },
+    {
+      "testName": "Mixed Object Structures",
+      "input": "[{\"id\":1,\"name\":\"Simple\"},{\"id\":2,\"name\":\"Complex\",\"details\":{\"age\":30,\"city\":\"NYC\"}},{\"id\":3,\"name\"...",
+      "expectedHeaders": 6,
+      "actualHeaders": 6,
+      "expectedRows": 4,
+      "actualRows": 4,
+      "success": true,
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": true
+    },
+    {
+      "testName": "Real-world API Response",
+      "input": "[{\"status\":\"success\",\"data\":{\"users\":[{\"id\":1,\"username\":\"john_doe\",\"email\":\"john@example.com\",\"prof...",
+      "expectedHeaders": 19,
+      "actualHeaders": 9,
+      "expectedRows": 1,
+      "actualRows": 1,
+      "success": true,
+      "headersMatch": false,
+      "rowsMatch": true,
+      "passed": false
+    },
+    {
+      "testName": "E-commerce Order Data",
+      "input": "[{\"order_id\":\"ORD-001\",\"customer\":{\"id\":123,\"name\":\"John Smith\",\"email\":\"john@example.com\",\"address\"...",
+      "expectedHeaders": 17,
+      "actualHeaders": 13,
+      "expectedRows": 1,
+      "actualRows": 1,
+      "success": true,
+      "headersMatch": false,
+      "rowsMatch": true,
+      "passed": false
+    },
+    {
+      "testName": "Large Dataset (500 items)",
+      "input": "[{\"id\":1,\"name\":\"User 1\",\"email\":\"user1@example.com\",\"active\":true,\"score\":28.594117687583086,\"metad...",
+      "expectedHeaders": 9,
+      "actualHeaders": 9,
+      "expectedRows": 500,
+      "actualRows": 500,
+      "success": true,
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": true
+    }
+  ],
+  "performanceTest": {
+    "processingTime": 8.1937,
+    "headersGenerated": 10,
+    "rowsProcessed": 2000,
+    "rowsPerSecond": 244089.97156351834
+  },
+  "timestamp": "2025-10-01T19:51:01.481Z"
+}

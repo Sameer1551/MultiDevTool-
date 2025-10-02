@@ -1,0 +1,90 @@
+{
+  "summary": {
+    "totalTests": 6,
+    "passed": 5,
+    "failed": 1,
+    "successRate": 83.33333333333334
+  },
+  "testResults": [
+    {
+      "testName": "Simple Array",
+      "input": "[{\"id\":1,\"name\":\"John\",\"age\":30},{\"id\":2,\"name\":\"Jane\",\"age\":25}]",
+      "expectedHeaders": 3,
+      "actualHeaders": 3,
+      "expectedRows": 2,
+      "actualRows": 2,
+      "success": true,
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": true
+    },
+    {
+      "testName": "Nested Objects",
+      "input": "[{\"user\":{\"personal\":{\"name\":\"Alice\",\"email\":\"alice@example.com\"},\"preferences\":{\"theme\":\"dark\"}}}]",
+      "expectedHeaders": 3,
+      "actualHeaders": 3,
+      "expectedRows": 1,
+      "actualRows": 1,
+      "success": true,
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": true
+    },
+    {
+      "testName": "Mixed Data Types",
+      "input": "[{\"string\":\"Hello\",\"number\":42,\"boolean\":true,\"null\":null,\"array\":[1,2,3],\"object\":{\"nested\":\"value\"...",
+      "expectedHeaders": 6,
+      "actualHeaders": 6,
+      "expectedRows": 1,
+      "actualRows": 1,
+      "success": true,
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": true
+    },
+    {
+      "testName": "Empty Array",
+      "input": "[]",
+      "expectedHeaders": 0,
+      "actualHeaders": 0,
+      "expectedRows": 0,
+      "actualRows": 0,
+      "success": false,
+      "error": "No array of data could be found in the JSON.",
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": false
+    },
+    {
+      "testName": "Single Item",
+      "input": "[{\"id\":1,\"name\":\"Solo\"}]",
+      "expectedHeaders": 2,
+      "actualHeaders": 2,
+      "expectedRows": 1,
+      "actualRows": 1,
+      "success": true,
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": true
+    },
+    {
+      "testName": "Large Dataset",
+      "input": "[{\"id\":1,\"name\":\"User 1\",\"email\":\"user1@example.com\",\"active\":true},{\"id\":2,\"name\":\"User 2\",\"email\":...",
+      "expectedHeaders": 4,
+      "actualHeaders": 4,
+      "expectedRows": 100,
+      "actualRows": 100,
+      "success": true,
+      "headersMatch": true,
+      "rowsMatch": true,
+      "passed": true
+    }
+  ],
+  "performanceTest": {
+    "processingTime": 5.240000000000002,
+    "headersGenerated": 6,
+    "rowsProcessed": 1000,
+    "rowsPerSecond": 190839.6946564885
+  },
+  "timestamp": "2025-10-01T19:26:42.086Z"
+}

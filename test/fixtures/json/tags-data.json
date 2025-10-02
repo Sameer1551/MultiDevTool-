@@ -1,0 +1,52 @@
+[
+  {
+    "tags": "technology",
+    "months": "January",
+    "prime_numbers": 2
+  },
+  {
+    "tags": "science",
+    "months": "February",
+    "prime_numbers": 3
+  },
+  {
+    "tags": "programming",
+    "months": "March",
+    "prime_numbers": 5
+  },
+  {
+    "tags": "art",
+    "months": "April",
+    "prime_numbers": 7
+  },
+  {
+    "tags": "history",
+    "months": "May",
+    "prime_numbers": 11
+  },
+  {
+    "tags": "travel",
+    "months": "June",
+    "prime_numbers": 13
+  },
+  {
+    "tags": "food",
+    "months": "July",
+    "prime_numbers": 17
+  },
+  {
+    "tags": "health",
+    "months": "August",
+    "prime_numbers": 19
+  },
+  {
+    "tags": "sports",
+    "months": "September",
+    "prime_numbers": 23
+  },
+  {
+    "tags": "finance",
+    "months": "October",
+    "prime_numbers": 29
+  }
+]

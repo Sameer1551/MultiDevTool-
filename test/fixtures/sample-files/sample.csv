@@ -1,0 +1,6 @@
+name,age,email,role,active
+John Doe,30,john@example.com,developer,true
+Jane Smith,25,jane@example.com,designer,true
+Bob Johnson,35,bob@example.com,manager,false
+Alice Brown,28,alice@example.com,developer,true
+Charlie Wilson,42,charlie@example.com,admin,true
